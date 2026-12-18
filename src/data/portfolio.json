@@ -2,17 +2,21 @@
   "profile": {
     "name": "Anugerah Tallenta Agung",
     "eyebrow": "INFORMATION SYSTEMS · SOFTWARE DEVELOPMENT",
-    "headline": "I build fun things for the me and the community.",
-    "intro": "I'm an Information Systems student interested in backend engineering and turning practical problems into simple, dependable software. I enjoy learning how systems fit together—from the user interface to the data and infrastructure behind it.",
+    "headline": "I build fun things for me and the community.",
+    "intro": "I'm an Information Systems student interested in backend engineering and turning practical problems into simple, dependable software. I enjoy learning how systems fit together, from the user interface to the data and infrastructure behind it.",
     "location": "Indonesia",
     "availability": "Open to opportunities",
     "email": "tallentaanugerah@proton.me",
-    "avatar": "",
+    "avatar": "/images/avatar.png",
     "resumeUrl": "",
     "socials": [
       {
         "label": "GitHub",
         "url": "https://github.com/Codecooo"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/anugerah-tallenta-agung-661b60303/"
       }
     ],
     "skills": [
@@ -30,6 +34,29 @@
     "about": "I am an Information Systems student interested in backend development, software architecture, and building practical tools. I enjoy working across application code, data, and infrastructure."
   },
   "projects": [
+    {
+      "title": "Capcinku",
+      "kind": "A cashier and forecasting app for Capcin Asweger",
+      "description": "A website for cashier and demand/stock forecasts using ML model built as a capstone project in Asah by Dicoding with my team.",
+      "stack": [
+        "React",
+        "Express JS",
+        "PostgreSQL"
+      ],
+      "status": "In development",
+      "cover": "/images/capcinku.png",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/CapstoneAsahCapcin/capcinku"
+        }
+      ],
+      "highlights": [
+        "Input orders for cincau in the outlet easily in the cashier app.",
+        "The app admin panel has demand and stock forecasts based on sales trends, weather, and academic holidays to prevent overbuying for cincau.",
+        "Employee could easily make a recap for their shift and immediately see if there is a discrepency between actual money vs recorded money."
+      ]
+    },
     {
       "title": "DrDoctor",
       "kind": "Community platform · Mobile app",
@@ -87,11 +114,11 @@
         "JavaScript"
       ],
       "status": "Finished",
-      "cover": "",
+      "cover": "/images/royong.jpeg",
       "links": [
         {
           "label": "Source code",
-          "url": "https://github.com/Codecooo/LiteraWorker"
+          "url": "https://github.com/Royong-Dev/Royong"
         }
       ],
       "highlights": [
@@ -101,7 +128,14 @@
       ]
     }
   ],
-  "achievements": [],
+  "achievements": [
+    {
+      "title": "Beasiswa Cendekia BAZNAS 2026 Dalam Negeri",
+      "date": "2026-2028",
+      "issuer": "BAZNAS RI",
+      "description": "I received scholarship from BAZNAS in the Beasiswa Cendekia BAZNAS 2026. During the scholarship, I received mentorship and participated in many activities both offline/online. With this scholarship, I learned about importance of social and inclusion in an organization."
+    }
+  ],
   "experience": [
     {
       "role": "Production Operator & Layout Intern",
