@@ -67,7 +67,7 @@
         "PostgreSQL"
       ],
       "status": "In development",
-      "cover": "",
+      "cover": "/images/drdoctor.png",
       "links": [
         {
           "label": "Source code",
@@ -137,6 +137,12 @@
     }
   ],
   "experience": [
+    {
+      "role": "Cohort - AI Full-Stack Developer",
+      "organization": "Asah by Dicoding Supported by GoTo",
+      "period": "6 months",
+      "description": "I entered bootcamp Asah by Dicoding in 2026 for sharping my fullstack development skills and learn new friends. During the bootcamp period, I became the project leader for my team of 6 during the capstone project where we build a forecasting and cashier app for UMKM in Surabaya."
+    },
     {
       "role": "Production Operator & Layout Intern",
       "organization": "Atma Media",
