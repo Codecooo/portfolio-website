@@ -1,0 +1,113 @@
+{
+  "profile": {
+    "name": "Anugerah Tallenta Agung",
+    "eyebrow": "INFORMATION SYSTEMS · SOFTWARE DEVELOPMENT",
+    "headline": "I build fun things for the me and the community.",
+    "intro": "I'm an Information Systems student interested in backend engineering and turning practical problems into simple, dependable software. I enjoy learning how systems fit together—from the user interface to the data and infrastructure behind it.",
+    "location": "Indonesia",
+    "availability": "Open to opportunities",
+    "email": "tallentaanugerah@proton.me",
+    "avatar": "",
+    "resumeUrl": "",
+    "socials": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Codecooo"
+      }
+    ],
+    "skills": [
+      "C#",
+      ".NET / ASP.NET Core",
+      "JavaScript / TypeScript",
+      "PHP Laravel",
+      "React",
+      "Flutter",
+      "Python",
+      "PostgreSQL",
+      "Git",
+      "Networking"
+    ],
+    "about": "I am an Information Systems student interested in backend development, software architecture, and building practical tools. I enjoy working across application code, data, and infrastructure."
+  },
+  "projects": [
+    {
+      "title": "DrDoctor",
+      "kind": "Community platform · Mobile app",
+      "description": "A strategy showcase platform for Arknights players to discover, share, and discuss video-based stage strategies.",
+      "stack": [
+        "Flutter",
+        "ASP.NET Core",
+        "PostgreSQL"
+      ],
+      "status": "In development",
+      "cover": "",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Codecooo/drdoctor"
+        }
+      ],
+      "highlights": [
+        "MVP scope centers on discovering game stages and watching video-based strategy guides.",
+        "Strategy submissions are organized by stage and include a video link, description, tags, and thumbnail.",
+        "Community features are planned around stars and comments."
+      ]
+    },
+    {
+      "title": "Arknights Stage Compiler",
+      "kind": "Developer tool · Data processing",
+      "description": "A Python tool that transforms game data into structured JSON for use by the DrDoctor application, with validation and tests for the generated output.",
+      "stack": [
+        "Python",
+        "uv",
+        "pytest",
+        "JSON"
+      ],
+      "status": "In development",
+      "cover": "",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Codecooo/arknights-stage-compiler"
+        }
+      ],
+      "highlights": [
+        "Processes Arknights game data into normalized, versioned JSON datasets.",
+        "Covers stage and operator data, including enemy attributes, routes, operator skills, and asset references.",
+        "Includes automated validation and pytest coverage for generated output."
+      ]
+    },
+    {
+      "title": "Royong",
+      "kind": "A crowdfunding website inspired by Kickstarter",
+      "description": "A website for crowdfunding entrepreneurs particularly small to medium enterprises in Indonesia",
+      "stack": [
+        "PHP",
+        "Laravel",
+        "JavaScript"
+      ],
+      "status": "Finished",
+      "cover": "",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Codecooo/LiteraWorker"
+        }
+      ],
+      "highlights": [
+        "Post a crowdfund project to receive funding from regular people.",
+        "Support a crowdfund project from choosing the provided benefits or voluntary donation.",
+        "Built in PHP Laravel with Blade and JavaScript for frontend interactivity."
+      ]
+    }
+  ],
+  "achievements": [],
+  "experience": [
+    {
+      "role": "Production Operator & Layout Intern",
+      "organization": "Atma Media",
+      "period": "4-month internship",
+      "description": "Worked with print-production and layout workflows, including A3+ printing, direct-to-film (DTF), and heat-press production."
+    }
+  ]
+}
