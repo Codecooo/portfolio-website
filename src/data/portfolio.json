@@ -49,6 +49,10 @@
         {
           "label": "Source code",
           "url": "https://github.com/CapstoneAsahCapcin/capcinku"
+        },
+        {
+          "label": "Website",
+          "url": "https://capstone-project-rho-sandy.vercel.app/"
         }
       ],
       "highlights": [
