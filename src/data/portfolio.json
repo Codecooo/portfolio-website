@@ -23,6 +23,7 @@
       "C#",
       ".NET / ASP.NET Core",
       "JavaScript / TypeScript",
+      "AI Workflows",
       "PHP Laravel",
       "React",
       "Flutter",
@@ -43,7 +44,7 @@
         "Express JS",
         "PostgreSQL"
       ],
-      "status": "In development",
+      "status": "Finished",
       "cover": "/images/capcinku.png",
       "links": [
         {
@@ -59,6 +60,30 @@
         "Input orders for cincau in the outlet easily in the cashier app.",
         "The app admin panel has demand and stock forecasts based on sales trends, weather, and academic holidays to prevent overbuying for cincau.",
         "Employee could easily make a recap for their shift and immediately see if there is a discrepency between actual money vs recorded money."
+      ]
+    },
+    {
+      "title": "DoTrain",
+      "kind": "An agentic website for Northstar Learning (Fictional) to generate training module template",
+      "description": "An agentic website for fictional company Northstar Learning a training and coaching company to quickly generate training template from zero. The app uses LangChain and LangGraph for the agent building blocks. The app is in development and the current progress is still on agents with RAG, frontend, and backend API planned in the near future",
+      "stack": [
+        "React",
+        "Express JS",
+        "LangChain",
+        "LangGraph",
+        "Bun"
+      ],
+      "status": "In development",
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/Codecooo/dotrain"
+        }
+      ],
+      "highlights": [
+        "Generate training module template using AI Agents from user prompt.",
+        "Currently the agents setup is almost complete with RAG, frontend, and backend implementation on the way.",
+        "Quickly add context and save the training module in the website (PLANNED)."
       ]
     },
     {
